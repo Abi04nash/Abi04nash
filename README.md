@@ -30,7 +30,7 @@
 
 | ⚔️ LeetCode Knight (Top 4%) | 📊 Codeforces Pupil | 🥇 Code-O-Olympics 2024 |
 | :--- | :--- | :--- |
-| Peak Rating: **1891**<br>Solved: **900+** DSA problems<br>Active in weekly & bi-weekly contests. | Max Rating: **1222**<br>Solved: **250+** algorithmic problems. | Secured **11th rank** out of 100+ participants in a high-speed problem-solving event. |
+| Peak Rating: **1891**<br>Solved: **1000+** DSA problems<br>Active in weekly & bi-weekly contests. | Max Rating: **1222**<br>Solved: **250+** algorithmic problems. | Secured **11th rank** out of 100+ participants in a high-speed problem-solving event. |
 
 <div align="center">
   <br>
